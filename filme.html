@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>busca de filmes</title>
+<link rel="stylesheet" href="filme.css">
+</head>
+
+<body>
+<div class="app">
+
+<h2>Busca de filmes</h2>
+
+<form id="formBusca" class="busca">
+<input type="text" id="termo" placeholder="Digite o título (ex.: Batman)" autocomplete="off" required>
+<button type="submit" id="buscar">Buscar</button>
+</form>
+
+<p id="mensagem" class="mensagem"></p>
+
+<!-- Tela 1: resultados da busca -->
+<section id="telaResultados" hidden>
+<ul id="resultados" class="resultados"></ul>
+<button id="maisResultados" hidden>Carregar mais</button>
+</section>
+
+<!-- Tela 2: detalhes do filme escolhido -->
+<section id="telaDetalhe" hidden>
+<div id="detalhe" class="detalhe"></div>
+<button id="voltar">Voltar</button>
+</section>
+
+</div>
+<script src="filme.js"></script>
+</body>
+</html>
